@@ -1,0 +1,24 @@
+{
+  "evaluation_timestamp": "2025-10-01T13:51:51.630348",
+  "model_episode": 10,
+  "evaluation_episodes": 5,
+  "mean_reward": 21.4,
+  "std_reward": 7.83836717690617,
+  "best_reward": 33.0,
+  "worst_reward": 9.0,
+  "mean_length": 25.8,
+  "rewards": [
+    21.0,
+    19.0,
+    25.0,
+    9.0,
+    33.0
+  ],
+  "lengths": [
+    27.0,
+    22.0,
+    25.0,
+    13.0,
+    42.0
+  ]
+}
